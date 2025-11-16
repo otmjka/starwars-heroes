@@ -1,10 +1,13 @@
 import type { FC } from 'react';
-import { PeopleList } from './ui/PeopleList';
 
-const IndexPage: FC = () => (
-  <div data-testid="starwars-app" className="bg-red-500">
-    <PeopleList />
-  </div>
-);
+import { Heroes } from '@/widgets/Heroes';
+
+const IndexPage: FC = () => {
+  return (
+    <div data-testid="starwars-app">
+      <Heroes />
+    </div>
+  );
+};
 
 export default IndexPage;
