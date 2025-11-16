@@ -25,9 +25,9 @@ describe('App tests', () => {
     expect(localStorage.getItem('REACT_QUERY_CACHE')).toBeNull();
 
     const router = createMemoryRouter(appRoutes, {
-      initialEntries: ['/starwars/'],
+      initialEntries: ['/starwars-heroes/'],
       initialIndex: 0,
-      basename: '/starwars/',
+      basename: '/starwars-heroes/',
     });
     let debug: () => void = () => {};
     await act(async () => {
