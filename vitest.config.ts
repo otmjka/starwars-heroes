@@ -7,7 +7,7 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
-      '@/components/ui': path.resolve(__dirname, './src/shared/components/ui'),
+      '@/shared/ui': path.resolve(__dirname, './src/shared/ui'),
       '@': path.resolve(__dirname, './src'),
     },
   },
